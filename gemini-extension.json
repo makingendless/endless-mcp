@@ -1,0 +1,11 @@
+{
+  "name": "endless",
+  "version": "1.0.0",
+  "description": "Research social media, search brand assets and generate images, video and audio in your Endless workspace.",
+  "mcpServers": {
+    "endless": {
+      "type": "http",
+      "url": "https://mcp.endless.app"
+    }
+  }
+}
