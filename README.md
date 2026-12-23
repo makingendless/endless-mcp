@@ -20,7 +20,9 @@ Transport: Streamable HTTP. Sign-in: OAuth with your Endless account. There is n
 gemini extensions install https://github.com/makingendless/endless-mcp
 ```
 
-Start `gemini` and run `/mcp auth endless` to sign in.
+The extension installs, but signing in to Endless from Gemini CLI does not work yet: Gemini CLI only
+supports OAuth servers with dynamic client registration, which Endless does not offer. We are working
+on it. Until then, use another client from this list.
 
 ### Skill only
 
