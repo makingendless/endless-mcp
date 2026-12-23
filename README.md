@@ -30,6 +30,15 @@ gemini extensions install https://github.com/makingendless/endless-mcp
 
 Start `gemini` and run `/mcp auth endless` to sign in.
 
+### Hermes Agent
+
+```bash
+hermes plugins install https://github.com/makingendless/endless-mcp --enable
+hermes mcp login endless
+```
+
+The second command opens your browser to sign in. Start a new session afterwards. `plugin.json` marks the server as `untrusted`, so Hermes asks before it runs an Endless tool.
+
 ### Skill only
 
 For any agent supported by [skills.sh](https://skills.sh):
