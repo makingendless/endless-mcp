@@ -14,15 +14,21 @@ Transport: Streamable HTTP. Sign-in: OAuth with your Endless account. There is n
 
 ## Install
 
+### Antigravity
+
+```bash
+agy plugin install https://github.com/makingendless/endless-mcp
+```
+
+To sign in, open `/plugin` in `agy`, expand `endless` under Installed and choose **Sign in**. To add only the server, run `agy mcp add endless https://mcp.endless.app`.
+
 ### Gemini CLI
 
 ```bash
 gemini extensions install https://github.com/makingendless/endless-mcp
 ```
 
-The extension installs, but signing in to Endless from Gemini CLI does not work yet: Gemini CLI only
-supports OAuth servers with dynamic client registration, which Endless does not offer. We are working
-on it. Until then, use another client from this list.
+Start `gemini` and run `/mcp auth endless` to sign in.
 
 ### Skill only
 
@@ -95,6 +101,7 @@ Terms of service: [endless.app/legal/terms-of-service](https://endless.app/legal
 
 | File | Used by |
 | --- | --- |
+| [`.antigravity-plugin/plugin.json`](./.antigravity-plugin/plugin.json), [`mcp_config.json`](./mcp_config.json) | Antigravity |
 | [`gemini-extension.json`](./gemini-extension.json) | Gemini CLI |
 | [`plugin.json`](./plugin.json), [`mcp.json`](./mcp.json) | Clients that support [Agent Plugins](https://agent-plugins.org) |
 | [`.cursor-plugin/plugin.json`](./.cursor-plugin/plugin.json) | Cursor and Grok Build |

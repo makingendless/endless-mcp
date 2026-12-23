@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "endless",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Research social media, search brand assets and generate images, video and audio in your Endless workspace.",
   "author": {
     "name": "Endless Machine Corp.",
@@ -11,5 +11,14 @@
   "homepage": "https://endless.app/mcp",
   "repository": "https://github.com/makingendless/endless-mcp",
   "license": "MIT",
-  "keywords": ["mcp", "marketing", "social-media", "image-generation", "video-generation", "transcription", "brand-assets"]
+  "keywords": ["mcp", "marketing", "social-media", "image-generation", "video-generation", "transcription", "brand-assets"],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "endless": {
+          "trust": "untrusted"
+        }
+      }
+    }
+  }
 }

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "endless",
+  "displayName": "Endless",
+  "version": "1.0.1",
+  "description": "Research social media, search your brand assets and generate images, video and audio in your Endless workspace.",
+  "logo": "assets/icon.png",
+  "suggestedPrompts": [
+    "Which Endless workspace am I using, and how many credits does it have?",
+    "Find the latest product photos in my Endless library",
+    "Quote a 5-second product video from an image in my library"
+  ],
+  "author": {
+    "name": "Endless Machine Corp.",
+    "url": "https://endless.app"
+  },
+  "homepage": "https://endless.app/mcp",
+  "repository": "https://github.com/makingendless/endless-mcp",
+  "license": "MIT",
+  "keywords": ["mcp", "marketing", "social-media", "image-generation", "video-generation", "transcription", "brand-assets"]
+}
