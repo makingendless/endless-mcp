@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "endless",
   "displayName": "Endless",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Research social media, search your brand assets and generate images, video and audio in your Endless workspace.",
   "logo": "assets/icon.png",
   "suggestedPrompts": [

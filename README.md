@@ -89,7 +89,8 @@ Ask your agent: "Which Endless workspace am I using?" It calls `endless_workspac
 | Search and read assets, projects, chats and skills | Free |
 | Import a link or upload a file | Free |
 | Rename, organize, trash and restore assets; create and edit projects | Free |
-| Read, draw on and comment on canvases | Free |
+| Create and edit skills, and save a project's rules | Free |
+| Read, create, draw on and comment on canvases | Free |
 | Read public profiles, posts, comments, trends and ad libraries | Credits |
 | Transcribe a link or analyze a video | Credits |
 | Generate images, video, speech, music and sound effects | Credits, quoted first |
@@ -99,7 +100,7 @@ Current plans and credits: [endless.app/pricing](https://endless.app/pricing).
 ## Access and data
 
 - Every tool call goes to the hosted server at `mcp.endless.app` and acts as your Endless account, with the same permissions as in the app.
-- The server can change your workspace: it can add, rename, organize and trash assets, edit projects, and draw on canvases. Canvas edits cannot be undone. Trashed assets can be restored until someone empties the trash.
+- The server can change your workspace: it can add, rename, organize and trash assets, create and edit projects and skills, and draw on canvases. Canvas edits cannot be undone. A changed skill keeps its previous version, which you can restore in Endless. Trashed assets can be restored until someone empties the trash.
 - Generation, social reads, transcription and video analysis spend your workspace's credits.
 - This repository contains configuration and instructions only. It has no executable code and stores no credentials.
 
